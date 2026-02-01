@@ -1,0 +1,29 @@
+{
+  "name": "mcp-practice",
+  "version": "1.0.0",
+  "description": "Beginning to learn Basic MCP server",
+  "main": "build/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vishalbodkhe531/MCP-Server.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vishalbodkhe531/MCP-Server/issues"
+  },
+  "homepage": "https://github.com/vishalbodkhe531/MCP-Server#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^25.1.0",
+    "typescript": "^5.9.3"
+  }
+}
